@@ -1353,44 +1353,19 @@ This project demonstrates experience with:
 
 ---
 
-# License
+## License
 
-This repository is licensed under:
+Copyright © 2026 Harshavardhan Sekar.
 
-**AGPL-3.0**
+This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only).
 
-See:
+See the [LICENSE](LICENSE) file for the full license terms.
 
-[LICENSE](LICENSE)
+Third-party libraries and pretrained models remain subject to their respective licenses.
 
-Ultralytics-based components are subject to their applicable licensing terms.
+## Author
 
-For closed-source commercial deployments, review the relevant Ultralytics licensing requirements separately.
+**Harshavardhan Sekar**
 
----
-
-# Attribution
-
-Third-party components and model dependencies are documented in:
-
-[ATTRIBUTIONS.md](ATTRIBUTIONS.md)
-
----
-
-# Author
-
-**Harshavardhan Coimbatore Sekar**
-
-Autonomous Mobile Robots · ROS 2 · Robot Perception · Navigation · Edge AI
-
-GitHub:
-
-**HARSHAVARDHAN-SEKAR**
-
----
-
-## Project Status
-
-**Research prototype — actively developed and validated through CI, synthetic scheduler experiments and real CUDA inference tests.**
-
-The current repository demonstrates the architecture and software pipeline while clearly separating validated functionality from future robot-hardware and Jetson performance claims.
+- GitHub: https://github.com/HARSHAVARDHAN-SEKAR
+- LinkedIn: https://www.linkedin.com/in/cbeharsha/
